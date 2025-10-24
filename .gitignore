@@ -1,0 +1,39 @@
+# 依赖目录
+node_modules/
+dist/
+
+# 日志文件
+*.log
+
+# 环境变量文件
+.env
+.env.local
+.env.development
+.env.production
+
+# 编辑器目录和文件
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 构建输出
+build/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 调试文件
+*.pdb
+
+# 本地开发文件
+*.local
