@@ -29,6 +29,7 @@
 ### 方法一：直接下载安装（推荐）
 
 前往 [Releases页面](https://gitee.com/kaikz/project-time-tracker/releases)下载最新版本的安装包：
+本项目为本人开发，gitee上保持最新版本，也可到GitHub下的release下下载
 
 - Windows: `项目工时追踪系统 Setup 2.0.exe`
 
@@ -128,5 +129,6 @@ project-time-tracker/
 
 - **作者**: 伤心的红豆饼
 - **Gitee**: [ @kkz ](https://gitee.com/kaikz)
+
 
 *让工时记录变得简单，让项目管理更高效。*
